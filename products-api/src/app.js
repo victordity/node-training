@@ -1,10 +1,9 @@
 // src/app.js
 
 const fastify = require('fastify');
-const app = fastify()
+const app = fastify();
+const MainController = require('./controller/MainController');
 
-app.get('/', (request, reply) => {
-    reply.send('Hello World!')
-})
+app.get('/', MainController.index)
 
 module.exports = app;

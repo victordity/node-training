@@ -7,6 +7,12 @@ const ProductController = {
     },
     async bySku(request, reply) {
         const result = await repository.find(request.params.sku)
+        if (!result) {
+            return reply.status(404).send({
+                error: 'Product not found',
+                message: `Product with SKU '${request.params.sku}' not found`
+            })
+        }
         reply.send(result)
     },
     create(request, reply) {

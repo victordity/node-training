@@ -1,12 +1,9 @@
-const db = [
-    { sku: '123', name: 'Shampoo' },
-    { sku: '456', name: 'Condicionador' },
-    { sku: '678', name: 'Escova de Cabelo' },
-]
+const { dynamodb } = require('../config/dynamodb')
 
 const ProductRepository = {
-    async list() {
-        return db
+    list() {
+        dynamodb.get({})
+        .promise()
     },
     async find(sku) {
         return db.find(p => p.sku === sku)

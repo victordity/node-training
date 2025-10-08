@@ -16,7 +16,7 @@ const ProductController = {
         reply.send(result)
     },
     create(request, reply) {
-        reply.status(201)
+        reply.status(201).send()
         
     },
     update(request, reply) {

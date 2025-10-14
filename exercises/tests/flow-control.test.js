@@ -1,4 +1,4 @@
-const { checkMultiple, checkStatus } = require("../src/flow-control")
+const { checkMultiple, checkStatus } = require("../src/basics-structures/4-flow-control")
 
 describe("Flow Control exercises", () => {
     test("Test checkMultiple", () => {

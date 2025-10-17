@@ -1,4 +1,4 @@
-const { calculeCircleArea, calculatePercentage, formatCurrency, checkValidNumber, convertToNumber } = require("../src/number-exercises")
+const { calculeCircleArea, calculatePercentage, formatCurrency, checkValidNumber, convertToNumber } = require("../src/basics-structures/2-number-exercises")
 
 describe("Number Exercises", () => {
     test("Test calculeCircleArea", () => {

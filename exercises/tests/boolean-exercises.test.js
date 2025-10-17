@@ -1,5 +1,5 @@
 
-const { checkValue, validateForm } = require("../src/boolean-exercises")
+const { checkValue, validateForm } = require("../src/basics-structures/1-boolean-exercises")
 
 describe("Boolean exercises - Tests", () => {
 
